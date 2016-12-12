@@ -206,5 +206,6 @@
 
 ## Дополнительная информация
 
-- В данном руководстве использовалась программа [cmder](http://cmder.net/) для замены стандартной командной строки Windows на более удобную, с поддержкой ctrl+c\ctrl+v, а также вкладок.
-- HDFS использует стандартные команды Linux для работы с файловой системой, поэтому полезно почитать [этот мануал](http://ubuntolog.ru/komandy-linux-dlya-raboty-s-fajlovoj-sistemoj.html)
+- В данном руководстве использовалась программа [cmder](http://cmder.net/) для замены стандартной командной строки Windows на более удобную, с поддержкой ctrl+c/ctrl+v, а также вкладок.
+- HDFS использует стандартные команды Linux для работы с файловой системой, поэтому полезно почитать [этот мануал](http://ubuntolog.ru/komandy-linux-dlya-raboty-s-fajlovoj-sistemoj.html).
+- Больше теории по Hadoop: [тут](https://habrahabr.ru/post/240405/), [тут](https://habrahabr.ru/company/dca/blog/267361/) и еще [тут](https://habrahabr.ru/company/dca/blog/268277/).
