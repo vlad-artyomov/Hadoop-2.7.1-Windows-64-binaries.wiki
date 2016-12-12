@@ -198,7 +198,7 @@
 
     ![5](https://cloud.githubusercontent.com/assets/9394989/21120891/97955c3e-c0da-11e6-8022-4fff85068f55.png)
 
-    > Процесс выполнения MapReduce задач можно также посмотреть в [localhost:8088/cluster/apps](в панели Resource Manager)
+    > Процесс выполнения MapReduce задач можно также посмотреть в (localhost:8088/cluster/apps)[в панели Resource Manager]
 
     Если вы все сделали верно, то результаты операции подсчета слов будут лежать в каталоге _/out_ на HDFS:
 
