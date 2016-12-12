@@ -204,3 +204,7 @@
 
     ![6](https://cloud.githubusercontent.com/assets/9394989/21120998/0858a192-c0db-11e6-8e99-0ebac30c6119.png)
 
+## Дополнительная информация
+
+- В данном руководстве использовалась программа [cmder](http://cmder.net/) для замены стандартной командной строки Windows на более удобную, с поддержкой ctrl+c\ctrl+v, а также вкладок.
+- HDFS использует стандартные команды Linux для работы с файловой системой, поэтому полезно почитать [этот мануал](http://ubuntolog.ru/komandy-linux-dlya-raboty-s-fajlovoj-sistemoj.html)
