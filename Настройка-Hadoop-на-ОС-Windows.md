@@ -171,7 +171,7 @@
 
     ![3](https://cloud.githubusercontent.com/assets/9394989/21119464/c0045212-c0d3-11e6-8ea7-0d2e61e19ff5.png)
 
-2. Запускаем HDFS демонов. После выполнения следующей команды стартуют _NameNode_и _DataNode_ на localhost. Появившиеся консольные окна **не закрывать**, иначе HDFS упадет! 
+2. Запускаем HDFS демонов. После выполнения следующей команды стартуют _NameNode_ и _DataNode_. Появившиеся консольные окна **не закрывать**, иначе HDFS упадет! 
     ```
     %HADOOP_HOME%\sbin\start-dfs.cmd
     ```
@@ -198,9 +198,9 @@
 
     ![5](https://cloud.githubusercontent.com/assets/9394989/21120891/97955c3e-c0da-11e6-8022-4fff85068f55.png)
 
+    > Процесс выполнения MapReduce задач можно также посмотреть в [http://localhost:8088/cluster/apps](панели управления Resource Manager).
+
     Если вы все сделали верно, то результаты операции подсчета слов будут лежать в каталоге _/out_ на HDFS:
 
     ![6](https://cloud.githubusercontent.com/assets/9394989/21120998/0858a192-c0db-11e6-8e99-0ebac30c6119.png)
-
-    > Процесс выполнения MapReduce задач можно также посмотреть в панели управления Resource Manager, открыв в браузере http://localhost:8088/cluster/apps
 
