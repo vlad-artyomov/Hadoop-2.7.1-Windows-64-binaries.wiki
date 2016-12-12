@@ -68,7 +68,6 @@
 5. Откройте файл _mapred-site.xml_ в любом текстовой редакторе и добавьте следующую конфигурацию, заменяя _%USERNAME%_ на имя пользователя в Windows:
     ```
 	<configuration>
-
 		<property>
 			<name>mapreduce.job.user.name</name>
 			<value>%USERNAME%</value>
@@ -88,7 +87,6 @@
 			<name>mapreduce.jobtracker.address</name>
 			<value>local</value>
 		</property>
-
 	</configuration>
     ```
 
