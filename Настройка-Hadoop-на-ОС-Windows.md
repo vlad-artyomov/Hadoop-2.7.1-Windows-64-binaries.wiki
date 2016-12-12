@@ -151,6 +151,11 @@
 		</property>
 
 		<property>
+	        <name>yarn.nodemanager.disk-health-checker.max-disk-utilization-per-disk-percentage</name>
+	        <value>99.0</value>
+		</property>
+
+		<property>
 		    <name>yarn.application.classpath</name>
 		    <value>%HADOOP_CONF_DIR%,%HADOOP_COMMON_HOME%/share/hadoop/common/*,%HADOOP_COMMON_HOME%/share/hadoop/common/lib/*,%HADOOP_HDFS_HOME%/share/hadoop/hdfs/*,%HADOOP_HDFS_HOME%/share/hadoop/hdfs/lib/*,%HADOOP_MAPRED_HOME%/share/hadoop/mapreduce/*,%HADOOP_MAPRED_HOME%/share/hadoop/mapreduce/lib/*,%HADOOP_YARN_HOME%/share/hadoop/yarn/*,%HADOOP_YARN_HOME%/share/hadoop/yarn/lib/*</value>
 		</property>
@@ -191,5 +196,13 @@
     hadoop jar %HADOOP_HOME%\share\hadoop\mapreduce\hadoop-mapreduce-examples-2.7.1.jar wordcount /README.txt /out
     ```
 
-   Если вы все сделали верно, то результаты операции подсчет слов будут лежать в каталоге _/out_ на HDFS
+    Результат выполнения будет выглядеть примерно так:
+
+    ![5](https://cloud.githubusercontent.com/assets/9394989/21120891/97955c3e-c0da-11e6-8022-4fff85068f55.png)
+
+    Если вы все сделали верно, то результаты операции подсчета слов будут лежать в каталоге _/out_ на HDFS:
+
+    ![6](https://cloud.githubusercontent.com/assets/9394989/21120998/0858a192-c0db-11e6-8e99-0ebac30c6119.png)
+
+    > Процесс выполнения MapReduce задач можно также посмотреть в панели управления Resource Manager, открыв в браузере http://localhost:8088/cluster/apps
 
