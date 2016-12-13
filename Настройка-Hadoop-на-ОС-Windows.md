@@ -2,7 +2,7 @@
 
 - Windows 7 x64 или новее
 - [Java SE Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-- [Hadoop 2.7.1 для Windows](https://github.com/karthikj1/Hadoop-2.7.1-Windows-64-binaries/releases/download/v2.7.1/hadoop-2.7.1.tar.gz)
+- [Hadoop 2.7.1 для Windows](https://github.com/vlad-artyomov/Hadoop-2.7.1-Windows-64-binaries/releases/download/v2.7.1/hadoop-2.7.1.tar.gz)
 
 ## Конфигурация
 
